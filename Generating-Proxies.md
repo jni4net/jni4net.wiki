@@ -41,3 +41,4 @@ Ready the files to be imported into your project:
 ***
 
 # Next Steps
+[[Calling .NET-compiled Libraries in Java | Calling .NET-compiled Libraries in Java]]
