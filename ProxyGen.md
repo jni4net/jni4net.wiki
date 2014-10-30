@@ -25,4 +25,4 @@ or simply type `Visual Studio Command Prompt`.
 Once opened, enter:  
 `corflags c:\users\you\desktop\proxygen.exe /32BIT+ /Force`,  (case sensitive).
 
-If the Command Prompt gives warning `CF011`, you may ignore that and move on to the next step.
+If the Command Prompt gives warning `CF011`, you may ignore it. The tool is ready for use in development.
