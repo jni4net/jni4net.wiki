@@ -1,3 +1,6 @@
+# About
+ProxyGen is a tool for Jni4Net and uses the GPL.3.0 license. 
+
 # Requirements
 
 Follow the [[Windows Environment Setup | Windows Environment Setup]] guide if you haven't.
