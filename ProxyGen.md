@@ -4,7 +4,7 @@ ProxyGen (`proxygen.exe`) is a command line executable for Jni4Net which exports
 # Files & Dependencies
 `proxygen.exe.config`  
 the tool's configuration file (in XML format),  
-*Note: As of Jni4Net version 0.8.8.0 this file does not have to be edited, but it can be to produce results.  
+_*Note: As of Jni4Net version 0.8.8.0 this file does not have to be edited, but it can be to produce results._  
 
 `jni4net.j-x.x.x.x.jar`  
 the Jni4Net assembly - for use with your Java IDE,  
@@ -28,6 +28,8 @@ es;comma\separated;classpath -dp .NET\dependencies;comma\separated;assemblies
 usage: proxygen.exe path\to\<library>.dll -wd work\directory -cp java\dependenci
 es;comma\separated;classpath -dp .NET\dependencies;comma\separated;assemblies`  
 
+***
+
 **Examples**
 
 When generating Java proxies for a .NET-compiled library, enter:  
@@ -37,3 +39,34 @@ When generating Java proxies for a .NET-compiled library, enter:
 `c:\users\you\desktop\proxygen.exe "c:\users\you\desktop\lib.dll" -wd "c:\users\you\desktop" -cp "c:\users\you\desktop\dependsA.dll","c:\users\you\desktop\dependsB.dll"`  
 
 ...keeping in mind your file paths. Using the Desktop is just arbitrary.
+
+#Output
+After the above steps, ProxyGen produces a total of four files and folders:  
+
+`jvm\`  
+A folder containing the Java source of your assembly.  
+
+`clr\`  
+A folder containing the C# source of your assembly.  
+
+`<_yourassembly_>.proxygen.xml`  
+The XML configuration file.  
+
+`build.cmd`  
+The executable Windows Command Script.
+
+***
+
+**Running build.cmd**  
+
+Running this script further exports two files:  
+
+`<_yourassembly_>.j4n.jar`  
+The .NET proxy of your assembly.  
+
+`<_yourassembly_>.j4n.dll`  
+The Java proxy of your assembly. **  
+
+As of version 0.8.8.0 and below, this file contains a discrepancy: Where it calls
+`csc`,  
+the script fails to produce the Java proxy as _"csc is not recognized as an internal or external command"_. One solution is to add an Environment Variable and System Path entry for the .NET Framework installation. Another solution is found at the [[ProxyGen Setup guide | ProxyGen Setup]].
