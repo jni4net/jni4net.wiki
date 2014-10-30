@@ -61,6 +61,9 @@ The executable Windows Command Script.
 
 Running this script further generates two files:  
 
+`target\`
+The target source for your assembly. Contains `.class` files.
+
 `<_yourassembly_>.j4n.jar`  
 The .NET proxy of your assembly.  
 
