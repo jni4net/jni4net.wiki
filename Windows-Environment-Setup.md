@@ -17,6 +17,6 @@ You may follow the download links and install the 32-bit version, and the rest o
 Simply follow the instructions found at this search link.
 
 [Add JAVA_HOME to your system Path](https://google.com/search?q=how+to+set+path+in+windows)  
-and create a separate entry for JAVA_HOME, `;%JAVA_HOME%\bin;`.
+and create a new entry for JAVA_HOME, `;%JAVA_HOME%\bin;`.
 
 Java commands can now be run from Windows Command Prompt. Remember to separate entries with semicolons (;) in between, then restart your computer.
