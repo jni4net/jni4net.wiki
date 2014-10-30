@@ -2,7 +2,7 @@
 
 Java IDE of your choice. For example, [Eclipse](https://www.eclipse.org/).
 
-Your .NET-compiled library (DLL), generated proxies, and Jni4Net dependencies. See the [[Generating Proxies guide | Generating Proxies]].
+Your .NET-compiled library (DLL), generated proxies and dependencies, and Jni4Net dependencies. See the [[Generating Proxies guide | Generating Proxies]] and checklist these resources.
 
 # Eclipse
 
