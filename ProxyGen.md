@@ -23,6 +23,6 @@ Open the Visual Studio Command Prompt. You can find it in the Start Menu via
 or simply type `Visual Studio Command Prompt`.
 
 Once opened, enter:  
-`corflags c:\users\you\desktop\proxygen.exe /32BIT+ /Force`,  (case sensitive).
+`corflags c:\users\you\desktop\proxygen.exe /32BIT+ /Force`,  (command and arguments are case-sensitive).
 
 If the Command Prompt gives warning `CF011`, you may ignore it. The tool is ready for use in development.
