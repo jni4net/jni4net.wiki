@@ -2,7 +2,7 @@
 * Package Contents
   * Source
   * Binaries
-    * ProxyGen
+    * [[ProxyGen | ProxyGen]]
 * Setup
   * [[Windows Environment Setup | Windows Environment Setup]]
   * ProxyGen Setup
