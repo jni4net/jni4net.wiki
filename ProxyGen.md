@@ -29,11 +29,11 @@ usage: proxygen.exe path\to\<library>.dll -wd work\directory -cp java\dependenci
 es;comma\separated;classpath -dp .NET\dependencies;comma\separated;assemblies`  
 
 For example:  
-`// When generating Java proxies for a .NET-compiled library, enter:  
-c:\users\you\desktop\proxygen.exe "c:\users\you\desktop\lib.dll" -wd "c:\users\you\desktop"`  
 
-..and,  
-`// When generating Java proxies for a .NET-compiled library with dependencies, enter:  
-c:\users\you\desktop\proxygen.exe "c:\users\you\desktop\lib.dll" -wd "c:\users\loc\desktop" -cp "c:\users\you\desktop\dependsA.dll","c:\users\you\desktop\dependsB.dll"`  
+When generating Java proxies for a .NET-compiled library, enter:  
+`c:\users\you\desktop\proxygen.exe "c:\users\you\desktop\lib.dll" -wd "c:\users\you\desktop"`  
+
+...when generating Java proxies for a .NET-compiled library with dependencies, enter:  
+`c:\users\you\desktop\proxygen.exe "c:\users\you\desktop\lib.dll" -wd "c:\users\loc\desktop" -cp "c:\users\you\desktop\dependsA.dll","c:\users\you\desktop\dependsB.dll"`  
 
 ...keeping in mind your file paths. Using the Desktop is just arbitrary.
