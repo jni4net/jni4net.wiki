@@ -5,7 +5,7 @@
     * ProxyGen
 * Setup
   * [[Windows Environment Setup | Windows Environment Setup]]
-  * [[ProxyGen | ProxyGen]]
+  * ProxyGen Setup
 * Implementation
   * Calling .NET-compiled Libraries in Java
   * Calling Java (JAR) in C#
