@@ -10,7 +10,7 @@ Microsoft Visual Studio 2010 Ultimate will work.
 Version 4.0.30319 will work. Minimum version is 2.0.50727. Can try later versions.
 
 [Java SE Development Kit](http://www.oracle.com/technetwork/articles/javase/index-jsp-138363.html)  
-You may follow the download links and install the 32-bit version, and the rest of this process should work.
+You may follow the download links and install the 32-bit version, and the rest of this process should go smoothly.
 
 # Setting JAVA_HOME
 [Set up your JAVA_HOME environment variable](https://google.com/search?q=how+to+set+java_home)  
