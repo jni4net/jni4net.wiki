@@ -1,5 +1,5 @@
 # About
-ProxyGen is a tool for Jni4Net and uses the GPL.3.0 license. 
+ProxyGen is a command line executable for Jni4Net which exports Java or .NET proxies. This eliminates the use of manually-created C++ proxies. It uses the GPL.3.0 license.
 
 # Requirements
 
