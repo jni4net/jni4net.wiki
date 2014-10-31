@@ -51,7 +51,7 @@ Ready the following resources to be imported into your project:
 
 **JARs - Quick Example with testjar.jar**
 
-Run `proxygen.exe` with the command,  
+Running `proxygen.exe` with the command,  
 `c:\users\you\desktop\proxygen.exe c:\users\you\desktop\testjar.jar -wd c:\users\you\desktop`  
 
 generates these to your desktop:  
