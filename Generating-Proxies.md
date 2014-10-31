@@ -26,24 +26,24 @@ Enter a command to `proxygen.exe` as follows:
 `c:\users\you\desktop\proxygen.exe c:\users\you\desktop\testlib.dll -wd c:\users\you\desktop`  
 
 Four files and folders in total will be created:  
-`clr\`  
-`jvm\`  
-`testlib.proxygen.xml`  
-`build.cmd`  
+> clr\  
+jvm\  
+testlib.proxygen.xml  
+build.cmd  
 
 Click and run the newly generated `build.cmd` file. Your .NET and Java proxies are created:  
-`testlib.j4n.dll`  
-`testlib.j4n.jar`  
-along with `target\`  
+> testlib.j4n.dll  
+testlib.j4n.jar  
+target\ included  
 
 Ready the following resources to be imported into your project:  
-`jni4net.j-0.8.8.0.jar`  
-`jni4net.n-0.8.8.0.dll`  
-`testlib.dll` _(the original)_  
-`testlib.j4n.jar`  
-`testlib.j4n.dll`  
-`jni4net.n.w32.v40-0.8.8.0.dll`  
-`target\` _(optional)_  
+> jni4net.j-0.8.8.0.jar  
+jni4net.n-0.8.8.0.dll  
+testlib.dll  
+testlib.j4n.jar  
+testlib.j4n.dll  
+jni4net.n.w32.v40-0.8.8.0.dll  
+target\ (optional)  
 
 *_Try not to include the rest of the generated files and folders as that would just increase the size of your project explorer/pipeline._
 
@@ -55,24 +55,24 @@ Running `proxygen.exe` with the command,
 `c:\users\you\desktop\proxygen.exe c:\users\you\desktop\testjar.jar -wd c:\users\you\desktop`  
 
 generates these to your desktop:  
-`clr\`  
-`jvm\`  
-`testjar.proxygen.xml`  
-`build.cmd`  
+> clr\  
+jvm\  
+testjar.proxygen.xml  
+build.cmd  
 
 Run `build.cmd` and receive,  
-`testjar.j4n.dll`  
-`testjar.j4n.jar`  
-`target\`
+> testjar.j4n.dll  
+testjar.j4n.jar  
+`target\  
 
-along with all the resulting resources to be imported into your project:  
-`jni4net.j-0.8.8.0.jar`  
-`jni4net.n-0.8.8.0.dll`  
-`testjar.jar`  
-`testjar.j4n.jar`  
-`testjar.j4n.dll`  
-`jni4net.n.w32.v40-0.8.8.0.dll`  
-`target\`
+then import these into your project:  
+> jni4net.j-0.8.8.0.jar  
+jni4net.n-0.8.8.0.dll  
+testjar.jar  
+testjar.j4n.jar  
+testjar.j4n.dll  
+jni4net.n.w32.v40-0.8.8.0.dll  
+target\  
 
 ***
 
