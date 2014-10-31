@@ -13,8 +13,8 @@ Version 4.0.30319 will work. Minimum version is 2.0.50727. Can try later version
 You may follow the download links and install the 32-bit version, and the rest of this process should go smoothly.
 
 # Setting JAVA_HOME
-[Set up your JAVA_HOME environment variable](https://google.com/search?q=how+to+set+java_home)  
-Simply follow the instructions found at this search link.
+[Set up your JAVA_HOME environment variable](https://google.com/search?q=how+to+set+java_home).  
+Simply follow the instructions found on the net.
 
 [Add JAVA_HOME to your system Path](https://google.com/search?q=how+to+set+path+in+windows)  
 by creating a new entry for JAVA_HOME, `;%JAVA_HOME%\bin;`.
