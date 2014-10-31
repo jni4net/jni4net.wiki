@@ -19,17 +19,10 @@ Add the following code to `Program.cs`:
 
 ```csharp
 using System;
-
 using net.sf.jni4net;
 using net.sf.jni4net.adaptors;
 using com.skipper.test;
-
-namespace Jni4NetTest
-{
-    class Program
-    {
-        static void Main(string[] args)
-        {
+...
             var setup = new BridgeSetup();
             setup.Verbose = true;
             setup.AddAllJarsClassPath("./");
@@ -43,9 +36,6 @@ namespace Jni4NetTest
 
             Console.WriteLine("\nPress any key to quit.");
             Console.ReadKey();
-        }
-    }
-}
 ```
 
 ***
@@ -58,11 +48,7 @@ Also, for the following dependencies set `Copy to Output Directory` to `Always C
 Build and run the project. The console should appear like this:
 ```
 ...
-Adding C:\Users\Loc\documents\visual studio 2010\Projects\Jni4NetTest\Jni4NetTest\bin\Debug\jni4net.j-0.8.8.0.jar
-...
-loaded testjar.j4n, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null from c:\users\loc\desktop\testjar.j4n.dll
+loaded testjar.j4n, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null from c:\users\you\desktop\testjar.j4n.dll
 Hello .NET, from Java!
 It works!
-
-Press any key to quit.
 ```
