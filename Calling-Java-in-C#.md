@@ -40,7 +40,7 @@ using com.skipper.test;
 
 ***
 
-Also, for the following dependencies set `Copy to Output Directory` to `Always Copy`:  
+Also, for the following dependencies set `Copy to Output Directory` to `Copy Always`:  
 ![copying dependencies to output folder](https://dl.dropboxusercontent.com/u/88958783/jni4net/wiki/jni4net_wiki_javaincsharp_1.png)
 
 ***
