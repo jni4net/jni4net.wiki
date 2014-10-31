@@ -71,8 +71,7 @@ The .NET proxy of your assembly.
 The Java proxy of your assembly. **  
 
 ***As of version 0.8.8.0 and below, `build.cmd` contains a discrepancy: Where it calls  
-`csc`,  
-the script fails to produce the Java proxy as _"csc is not recognized as an internal or external command"_. One solution is to add an Environment Variable and System Path entry for your .NET Framework installation. Another solution is found at the [[ProxyGen Setup guide | ProxyGen Setup]] - section two.  
+`csc`, the script fails to produce the Java proxy as _"csc is not recognized as an internal or external command"_. One solution is to add an Environment Variable and System Path entry for your .NET Framework installation. Another solution is found at the [[ProxyGen Setup guide | ProxyGen Setup]] - section two.  
 
 `csc.exe` is (most likely) found here:
 `C:\Windows\Microsoft.NET\Framework\vx.x.xxxxx\csc.exe`.
