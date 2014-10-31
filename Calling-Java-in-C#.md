@@ -11,8 +11,6 @@ Create a solution. For example, we will call it `Jni4NetTest`.
 Set up your solution explorer for `Jni4NetTest` as follows:  
 ![solution explorer setup](https://dl.dropboxusercontent.com/u/88958783/jni4net/wiki/jni4net_wiki_javaincsharp_0.png)
 
-*_Your proxies and dependencies should be in your project (not solution) root folder._
-
 ***
 
 Add the following code to `Program.cs`:  
@@ -42,6 +40,8 @@ using com.skipper.test;
 
 Also, for the following dependencies set `Copy to Output Directory` to `Copy Always`:  
 ![copying dependencies to output folder](https://dl.dropboxusercontent.com/u/88958783/jni4net/wiki/jni4net_wiki_javaincsharp_1.png)
+
+Your application's dependencies should be present in the same directory.
 
 ***
 
