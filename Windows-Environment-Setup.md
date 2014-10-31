@@ -20,3 +20,9 @@ Simply follow the instructions found on the net.
 by creating a new entry for JAVA_HOME, `;%JAVA_HOME%\bin;`.
 
 Java commands can now be run from Windows Command Prompt. Remember to separate entries with semicolons (;) in between, then restart your computer.
+
+***
+
+**Next Step**  
+
+[[Set up ProxyGen | ProxyGen Setup]]
