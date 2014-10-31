@@ -15,7 +15,7 @@ Open and extract these files to your favorite location, (the Desktop for example
 `lib/jni4net.n.w32.v40-0.8.8.0.dll`  
 `lib/jni4net.n-0.8.8.0.dll`  
 
-Because proxygen.exe is causing confusion between 32-bit and 64-bit versions of Java and .NET virtual machines, the following steps are required to modify the file for easier use.
+Because proxygen.exe is causing confusion between 32-bit and 64-bit versions of Java and CLR virtual machines, the following steps are required to modify the file for easier use.
 
 Open the Visual Studio Command Prompt. You can find it in the Start Menu via
 `All Programs > Microsoft Visual Studio (*) > Visual Studio Tools`  
