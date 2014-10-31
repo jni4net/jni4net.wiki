@@ -13,7 +13,7 @@ the Jni4Net assembly - for use with your Java IDE,
 the Jni4Net library - for use with your .NET IDE,
 
 and one version of
-`jni4net.n.wxx.vx0-x.x.x.x.dll`  
+`jni4net.n.wx0.vx0-x.x.x.x.dll`  
 which matches the build of your DLL or JAR of interest.
 
 At runtime, these files should be present at your application's build/install location, (as of version 0.8.8.0 and below).
@@ -74,12 +74,31 @@ The target source for your assembly. Contains `.class` files.
 The .NET proxy of your assembly.  
 
 `<_yourassembly_>.j4n.dll`  
-The Java proxy of your assembly. **  
+The Java proxy of your assembly.
 
-***As of version 0.8.8.0 and below, `build.cmd` contains a discrepancy: Where it calls `csc`, the script fails to produce the Java proxy as _"csc is not recognized as an internal or external command"_. One solution is to add an Environment Variable and System Path entry for your .NET Framework installation. Another solution is found at the [[ProxyGen Setup guide | ProxyGen Setup]] - section two.  
+# Importing
 
-`csc.exe` is (most likely) found here:
-`C:\Windows\Microsoft.NET\Framework\vx.x.xxxxx\csc.exe`.
+The result will of the previous steps is a total of six files to be imported into your project:  
+> jni4net.j-0.8.8.0.jar  
+ jni4net.n-0.8.8.0.dll  
+ <_your\_original\_assembly_>.dll or jar  
+ <_your_assembly_>.j4n.jar  
+ <_your_assembly_>.j4n.dll  
+ jni4net.n.wx0.vx0-x.x.x.x.dll  
+
+If creating a Java Application  
+> jni4net.j-0.8.8.0.jar and  
+<_your_assembly_>.j4n.jar  
+should be referenced in your project.
+
+If creating a .NET Application  
+> jni4net.n-0.8.8.0.dll and  
+<_your_assembly_>.j4n.dll  
+should be referenced in your project.  
+
+The rest should be present in your application's build location.  
 
 # Problems
-At the present time, like the issue above, `proxygen.exe` may throw a `BadImageFormatException` and not generate the [first four](./ProxyGen#Output) files and folders. This is resolved at the [[ProxyGen Setup guide | ProxyGen Setup]]. Users can also edit the Jni4Net source and program a workaround for this exception.
+As of version 0.8.8.0 and below, `build.cmd` contains a discrepancy: Where it calls `csc`, the script fails to produce the Java proxy as _"csc is not recognized as an internal or external command"_. One solution is to add an Environment Variable and System Path entry for your .NET Framework installation. Another solution is found at the [[ProxyGen Setup guide | ProxyGen Setup]]. `csc` refers to an executable from your .NET Framework installation and is found at `C:\Windows\Microsoft.NET\Framework\vx.x.xxxxx\csc.exe`.  
+
+At the present time, like the issue above, `proxygen.exe` may throw a `BadImageFormatException` and not generate the [first four](./ProxyGen#Output) files and folders. One solution exists in the [[ProxyGen Setup guide | ProxyGen Setup]]. Users can also edit the Jni4Net source and program a workaround for this exception.
