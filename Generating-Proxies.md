@@ -36,7 +36,7 @@ Click and run the newly generated `build.cmd` file. Your .NET and Java proxies a
 `testlib.j4n.jar`  
 along with `target\`  
 
-Ready the files to be imported into your project:  
+Ready the following resources to be imported into your project:  
 `jni4net.j-0.8.8.0.jar`  
 `jni4net.n-0.8.8.0.dll`  
 `testlib.dll` _(the original)_  
