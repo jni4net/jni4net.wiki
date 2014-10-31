@@ -44,12 +44,6 @@ import net.sf.jni4net.Bridge;
 `Build` and `Run As > Java Application`. Your console should appear like this:  
 ```
 ...
-clr.version         :v4.0.30319
-clr.arch            :32bit
-java.home           :C:\Program Files (x86)\Java\jre7
-java.version        :1.7.0_65
-sun.arch.data.model :32
-loading testlib.j4n, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null from C:\Users\Loc\Documents\_Java\Jni4NetTest\testlib.j4n.dll
 loaded testlib.j4n, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null from C:\Users\Loc\Documents\_Java\Jni4NetTest\testlib.j4n.dll
 Hello Java, from .NET!
 It works!
