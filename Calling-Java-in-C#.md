@@ -55,8 +55,3 @@ Also, for the following dependencies set `Copy to Output Directory` to `Always C
 
 ***
 
->!multi line spoiler  
->!multi line spoiler  
->!multi line spoiler  
->!multi line spoiler  
->!multi line spoiler  
