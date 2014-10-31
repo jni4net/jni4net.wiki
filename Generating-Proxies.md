@@ -76,10 +76,6 @@ target\
 
 ***
 
-**You now have all the required resources for your project and application.**
-
-***
-
 # Next Steps
 
 Two simple guides to implement Jni4Net with C# or Java.  
