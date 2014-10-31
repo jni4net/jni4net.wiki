@@ -25,3 +25,9 @@ Once opened, enter:
 `corflags c:\users\you\desktop\proxygen.exe /32BIT+ /Force`,  (command and arguments are case-sensitive).
 
 If the Command Prompt gives warning `CF011`, you may ignore it. The tool is ready for use in development.
+
+***
+
+**Next Step**  
+
+[[Generate Proxies - An example with testlib.dll | Generating Proxies]]
