@@ -41,7 +41,7 @@ Ready the files to be imported into your project:
 Running `proxygen.exe` with the command,
 `c:\users\you\desktop\proxygen.exe c:\users\you\desktop\testjar.jar -wd c:\users\you\desktop`  
 
-generates these to your desktop:
+generates these to your desktop:  
 `clr\`  
 `jvm\`  
 `testjar.proxygen.xml`  
@@ -50,6 +50,7 @@ generates these to your desktop:
 Run `build.cmd` and receive,  
 `testjar.j4n.dll`  
 `testjar.j4n.jar`  
+`target\`
 
 along with all the resulting resources to be imported into your project: 
 `jni4net.j-0.8.8.0.jar`  
