@@ -17,18 +17,11 @@ Set up your project explorer as follows:
 
 Create your `main` type as follows:  
 ```java
-package com.skipper.test;
-
 import java.io.File;
 import java.io.IOException;
-
 import testlib.Test;
 import net.sf.jni4net.Bridge;
-
-public class Program {
-
-	public static void main(String[] args) {
-		
+...
 		try {
 			
 			Bridge.setVerbose(true);
@@ -44,20 +37,13 @@ public class Program {
 		Test test = new Test();
 		test.Hello();
 		test.Repeat("It works!");
-		
-	}
-}
 ```  
 
 ***
 
 `Build` and `Run As > Java Application`. Your console should appear like this:  
 ```
-loading core from C:/Users/Loc/Documents/_Java/Jni4NetTest/jni4net.n-0.8.8.0.dll
-loading jni4net.n-0.8.8.0, Version=0.8.8.0, Culture=neutral, PublicKeyToken=134a23405600bab4 from C:\Users\Loc\Documents\_Java\Jni4NetTest\jni4net.n-0.8.8.0.dll
-loaded jni4net.n-0.8.8.0, Version=0.8.8.0, Culture=neutral, PublicKeyToken=134a23405600bab4 from C:\Users\Loc\Documents\_Java\Jni4NetTest\jni4net.n-0.8.8.0.dll
-Initialized jni4net core
-core loaded from C:/Users/Loc/Documents/_Java/Jni4NetTest/jni4net.n-0.8.8.0.dll
+...
 clr.version         :v4.0.30319
 clr.arch            :32bit
 java.home           :C:\Program Files (x86)\Java\jre7
