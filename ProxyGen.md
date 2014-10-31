@@ -76,4 +76,4 @@ The Java proxy of your assembly. **
 `C:\Windows\Microsoft.NET\Framework\vx.x.xxxxx\csc.exe`.
 
 # Problems
-At the present time, like the issue above, `proxygen.exe` may throw a `BadImageFormatException` and not generate the [first four](./ProxyGen#Output) files and folders. This is resolved at the [[ProxyGen Setup guide | ProxyGen Setup]] guide. Users can also edit the Jni4Net source and program a workaround for this exception.
+At the present time, like the issue above, `proxygen.exe` may throw a `BadImageFormatException` and not generate the [first four](./ProxyGen#Output) files and folders. This is resolved at the [[ProxyGen Setup guide | ProxyGen Setup]]. Users can also edit the Jni4Net source and program a workaround for this exception.
