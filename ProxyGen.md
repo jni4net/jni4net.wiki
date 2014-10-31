@@ -78,7 +78,7 @@ The Java proxy of your assembly.
 
 # Importing
 
-The result will of the previous steps is a total of six files to be imported into your project:  
+The result of the previous steps is a total of six files to be imported into your project:  
 > jni4net.j-0.8.8.0.jar  
  jni4net.n-0.8.8.0.dll  
  <_your\_original\_assembly_>.dll or jar  
