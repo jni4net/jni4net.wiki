@@ -22,11 +22,13 @@ At runtime, these files should be present at your application's build/install lo
 ProxyGen can be executed via the Windows Command Line. The above files should be extracted to the same directory as `proxygen.exe`.
 
 Its syntax goes as follows:  
-`usage: proxygen.exe path\to\<config>.xml  
+```
+usage: proxygen.exe path\to\<config>.xml  
 usage: proxygen.exe path\to\<library>.jar -wd work\directory -cp java\dependenci
 es;comma\separated;classpath -dp .NET\dependencies;comma\separated;assemblies
 usage: proxygen.exe path\to\<library>.dll -wd work\directory -cp java\dependenci
-es;comma\separated;classpath -dp .NET\dependencies;comma\separated;assemblies`  
+es;comma\separated;classpath -dp .NET\dependencies;comma\separated;assemblies
+```
 
 ***
 
