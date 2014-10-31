@@ -43,5 +43,7 @@ Ready the files to be imported into your project:
 # Next Steps
 
 Two simple guides to implement Jni4Net with C# or Java.  
-[[Calling Java in C# | Calling Java in C#]]
+
+[[Calling Java in C# | Calling Java in C#]]  
+
 [[Calling C# in Java | Calling C# in Java]]
