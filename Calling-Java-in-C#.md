@@ -4,7 +4,7 @@ C# IDE of your choice. For example, [Microsoft Visual Studio](http://www.visuals
 
 Your JAR file, generated proxies and dependencies, and Jni4Net dependencies. See the [[Generating Proxies guide | Generating Proxies]] and checklist these resources.
 
-# Eclipse
+# Visual Studio
 
 Create a solution. For example, we will call it `Jni4NetTest`.  
 
