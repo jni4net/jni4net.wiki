@@ -36,6 +36,32 @@ Ready the files to be imported into your project:
 
 ***
 
+**JARs - Quick Example with testjar.jar**
+
+Running `proxygen.exe` with the command,
+`c:\users\you\desktop\proxygen.exe c:\users\you\desktop\testjar.jar -wd c:\users\you\desktop`  
+
+generates these to your desktop:
+`clr\`  
+`jvm\`  
+`testjar.proxygen.xml`  
+`build.cmd`  
+
+Run `build.cmd` and receive,  
+`testjar.j4n.dll`  
+`testjar.j4n.jar`  
+
+along with all the resulting resources to be imported into your project: 
+`jni4net.j-0.8.8.0.jar`  
+`jni4net.n-0.8.8.0.dll`  
+`testlib.dll` _(the original)_  
+`testlib.j4n.jar`  
+`testlib.j4n.dll`  
+`jni4net.n.w32.v40-0.8.8.0.dll`  
+`target\` _(optional)_  
+
+***
+
 **You now have all the required resources for your project and application.**
 
 ***
