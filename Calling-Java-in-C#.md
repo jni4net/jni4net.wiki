@@ -1,6 +1,6 @@
 # Requirements
 
-C# IDE of your choice. For example, [Microsoft Visual Studio](http://www.visualstudio.com/downloads/download-visual-studio-vs). This guide will use Microsoft Visual Studio 2010.
+C# IDE of your choice. For example, [Microsoft Visual Studio](http://www.visualstudio.com/downloads/download-visual-studio-vs).
 
 Your JAR file, generated proxies and dependencies, and Jni4Net dependencies. See the [[Generating Proxies guide | Generating Proxies]] and checklist these resources.
 
