@@ -68,11 +68,11 @@ Run `build.cmd` and receive,
 along with all the resulting resources to be imported into your project: 
 `jni4net.j-0.8.8.0.jar`  
 `jni4net.n-0.8.8.0.dll`  
-`testlib.dll` _(the original)_  
+`testjar.jar`  
 `testlib.j4n.jar`  
 `testlib.j4n.dll`  
 `jni4net.n.w32.v40-0.8.8.0.dll`  
-`target\` _(optional)_  
+`target\`
 
 ***
 
