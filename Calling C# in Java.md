@@ -44,7 +44,7 @@ import net.sf.jni4net.Bridge;
 `Build` and `Run As > Java Application`. Your console should appear like this:  
 ```
 ...
-loaded testlib.j4n, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null from C:\Users\Loc\Documents\_Java\Jni4NetTest\testlib.j4n.dll
+loaded testlib.j4n, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null from C:\Users\you\Documents\_Java\Jni4NetTest\testlib.j4n.dll
 Hello Java, from .NET!
 It works!
 ```  
