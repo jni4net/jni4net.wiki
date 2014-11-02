@@ -63,7 +63,7 @@ build.cmd
 Run `build.cmd` and receive,  
 > testjar.j4n.dll  
 testjar.j4n.jar  
-`target\  
+target\  
 
 then import these into your project:  
 > jni4net.j-0.8.8.0.jar  
