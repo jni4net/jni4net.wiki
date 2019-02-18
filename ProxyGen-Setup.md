@@ -23,6 +23,8 @@ or simply type `Visual Studio Command Prompt`.
 
 Once opened, enter:  
 `corflags c:\users\you\desktop\proxygen.exe /32BIT+ /Force`,  (command and arguments are case-sensitive).
+Do this only if you have a 32BIT JDK, check with `java -version` 
+if proxygen is set wrongly to 32BIT, reset it with `corflags c:\users\you\desktop\proxygen.exe /32BIT- /Force`
 
 If the Command Prompt gives warning `CF011`, you may ignore it. The tool is ready for use in development.
 
